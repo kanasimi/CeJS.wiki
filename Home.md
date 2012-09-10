@@ -1,11 +1,12 @@
 ## feature
 
 ### i18n
-設定欲轉換的文字格式。
+1. 設定欲轉換的文字格式。
 
 	CeL.gettext.set_text({ '%n1 smart ways to spend %c2' : '%n1個花%c2的聰明方法' });
 
-3 tests
+1. 3 tests:
+
 	CeL.assert([ '十個花新臺幣柒萬圓整的聰明方法',
 		CeL.gettext('%n1 smart ways to spend %c2', 10, 70000) ]);
 
