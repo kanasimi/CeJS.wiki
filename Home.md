@@ -46,10 +46,6 @@ test 3:
 	CeL.gettext.set_domain('正體中文');
 	CeL.assert([ '十個花新臺幣柒萬圓整的聰明方法',
 			CeL.gettext('%smart way@1 to spend %c2', 10, 70000) ]);
-	CeL.assert([ '二十五個花新臺幣捌拾億捌萬圓整的聰明方法',
-			CeL.gettext('%smart way@1 to spend %c2', 25, 8000080000) ]);
-	CeL.assert([ '四萬〇三十五個花新臺幣伍佰玖拾捌萬陸仟玖佰貳拾捌圓整的聰明方法',
-			CeL.gettext('%smart way@1 to spend %c2', 40035, 5986928) ]);
 	
 	CeL.gettext.set_domain('en-US', true);
 	CeL.assert([ '10 smart ways to spend US$70,000',
