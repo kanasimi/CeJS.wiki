@@ -1,6 +1,6 @@
 ## i18n (Internationalization) / l10n (Localization)
 
-test 1:
+### test 1:
 
 	CeL.gettext.use_domain('TW');
 
@@ -8,7 +8,7 @@ test 1:
 	CeL.assert([ '已載入 20%…', CeL.gettext('Loading %1%..', 20) ]);
 
 
-test 2:
+### test 2:
 
 設定欲轉換的文字格式。
 
@@ -16,7 +16,7 @@ test 2:
 		'%n1 smart ways to spend %c2' : '%n1個花%c2的聰明方法'
 	}, 'Traditional Chinese');
 	
-test it:
+test it with 貨幣/currency:
 
 	CeL.assert([ '十個花新臺幣柒萬圓整的聰明方法',
 			CeL.gettext('%n1 smart ways to spend %c2', 10, 70000) ]);
@@ -28,7 +28,7 @@ test it:
 			CeL.gettext('%n1 smart ways to spend %c2', 40035, 5986928) ]);
 
 
-test 3:
+### test 3:
 
 	CeL.gettext.conversion['smart way'] = [ 'no %n', '1 %n', '%d %ns' ];
 	// You can also use this:
