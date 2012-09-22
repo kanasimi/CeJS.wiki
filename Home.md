@@ -3,7 +3,7 @@
 ### i18n
 test 1:
 
-	CeL.gettext.set_domain('TW');
+	CeL.gettext.use_domain('TW');
 
 	CeL.assert([ '載入中…', CeL.gettext('Loading..') ]);
 	CeL.assert([ '已載入 20%…', CeL.gettext('Loading %1%..', 20) ]);
@@ -43,10 +43,10 @@ test 3:
 		'%smart way@1 to spend %c2' : '%n1個花%c2的聰明方法'
 	}, 'TW');
 	
-	CeL.gettext.set_domain('正體中文');
+	CeL.gettext.use_domain('正體中文');
 	CeL.assert([ '十個花新臺幣柒萬圓整的聰明方法',
 			CeL.gettext('%smart way@1 to spend %c2', 10, 70000) ]);
 	
-	CeL.gettext.set_domain('en-US', true);
+	CeL.gettext.use_domain('en-US', true);
 	CeL.assert([ '10 smart ways to spend US$70,000',
 			CeL.gettext('%smart way@1 to spend %c2', 10, 70000) ]);
