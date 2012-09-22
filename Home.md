@@ -1,3 +1,3 @@
 ## feature
 
-* [[InternationalizationNew]]
+* [[Internationalization]]
