@@ -1,4 +1,4 @@
-### i18n (Internationalization) / l10n (Localization)
+# i18n (Internationalization) / l10n (Localization)
 
 test 1:
 
