@@ -1,5 +1,7 @@
 ## feature
 
+* Arbitrary-precision arithmetic / [[高精度計算]]
+
 * [[相依性處理]]
 
 * [[Internationalization]]
