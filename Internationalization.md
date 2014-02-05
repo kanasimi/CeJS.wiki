@@ -1,6 +1,6 @@
-# i18n (Internationalization) / l10n (Localization)
+## i18n (Internationalization) / l10n (Localization)
 
-##usage 2014/2/5
+###usage
 
 	//	define gettext() user domain resource location.
 	//	gettext() will auto load (CeL.env.domain_location + language + '.js').
@@ -9,7 +9,7 @@
 	//	declaration for gettext()
 	var _;
 
-##including
+###including
 	CeL.run('application.locale', function() {
 		// alias for CeL.gettext, then we can use _('message').
 		_ = CeL.gettext;
@@ -17,7 +17,7 @@
 
 
 
-##System message test
+###System message test
 	CeL.gettext.use_domain('TW', function() {
 		CeL.assert([ '載入中…', CeL.gettext('Loading..') ]);
 		CeL.assert([ '已載入 20%…', CeL.gettext('Loading %1%..', 20) ]);
@@ -26,7 +26,7 @@
 
 
 
-##basic test
+###basic test
 	//	設定欲轉換的文字格式。
 	CeL.gettext.set_text({
 		'%n1 smart ways to spend %c2' : '%Chinese/n1個花%c2的聰明方法'
@@ -34,18 +34,18 @@
 	
 	CeL.assert([ '十個花新臺幣柒萬圓整的聰明方法',
 			CeL.gettext('%n1 smart ways to spend %c2', 10, 70000) ],
-			'test it with 貨幣/currency##1');
+			'test it with 貨幣/currency###1');
 	
 	CeL.assert([ '二十五個花新臺幣捌拾億捌萬圓整的聰明方法',
 			CeL.gettext('%n1 smart ways to spend %c2', 25, 8000080000) ],
-			'test it with 貨幣/currency##2');
+			'test it with 貨幣/currency###2');
 	
 	CeL.assert([ '四萬〇三十五個花新臺幣伍佰玖拾捌萬陸仟玖佰貳拾捌圓整的聰明方法',
 			CeL.gettext('%n1 smart ways to spend %c2', 40035, 5986928) ],
-			'test it with 貨幣/currency##3');
+			'test it with 貨幣/currency###3');
 
 
-##test with 貨幣
+###test with 貨幣
 	CeL.gettext.conversion['smart way'] = [ 'no %n', '1 %n', '%d %ns' ];
 	// You can also use this:
 	CeL.gettext.conversion['smart way'] = function(count) {
@@ -73,7 +73,7 @@
 
 
 
-##runtime translate all nodes to show in specified language
+###runtime translate all nodes to show in specified language
 	//	including: interact.DOM will auto load application.locale.
 	CeL.run('interact.DOM', function() {
 		//	setup domain (language)
