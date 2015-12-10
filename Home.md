@@ -1,5 +1,7 @@
 ## feature
 
+* [直式四則運算]
+
 * [MediaWiki 自動化作業用的程式庫](../blob/master/application/net/wiki.js)，可用於編寫 Wikipedia/維基百科機器人
 
 * Arbitrary-precision arithmetic / [[高精度計算]]
